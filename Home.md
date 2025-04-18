@@ -4,8 +4,8 @@ This project was developed as part of a [Kaggle challenge](https://www.kaggle.co
 
 # Informations
 
-* [Guide d'utilisation](home/Guide-d'utilisation): Guide d'utilisation du code
-* [Structure du Projet](home/Structure-du-Projet): Structure et organisation des packages du code
-* [Justification des Choix](home/Justification-des-choix): Justification des choix de conception
-* [Fonctionnement du code](home/Fonctionnement-du-code): Description du fonctionnement du code
-* [More Details](home/More-Details): Sources et liens utiles
+* [Guide d'utilisation](Guide-d'utilisation): Guide d'utilisation du code
+* [Structure du Projet](Structure-du-Projet): Structure et organisation des packages du code
+* [Justification des Choix](Justification-des-choix): Justification des choix de conception
+* [Fonctionnement du code](Fonctionnement-du-code): Description du fonctionnement du code
+* [More Details](More-Details): Sources et liens utiles
